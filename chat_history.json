@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Mock response: Here's a script to create a sphere."
+        }
+      ],
+      "suggested_script": {
+        "code": "bpy.ops.mesh.primitive_uv_sphere_add()",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "make cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "To make a cube, you can follow these instructions depending on the material or method you'd like to use. Let me know if you have a specific medium in mind, but here are some general approaches:\n\n---\n\n### **1. Using Paper (Origami Cube)**\nYou can create a simple cube using paper and folding techniques.\n\n**Steps:**\n1. Start with 6 square pieces of paper.\n2. Fold each square into a modular unit (there are many origami tutorials online for making modular cubes).\n3. Connect the folded units by tucking the flaps into the pockets of each module until the cube is formed.\n\n---\n\n### **2. Drawing a Cube (2D Perspective)**\nTo draw a cube on paper:\n1. Draw a square.\n2. Draw another square slightly offset and overlapping the first.\n3. Connect the corresponding corners of the two squares with straight lines to create a 3D perspective.\n\n---\n\n### **3. Using Cardboard (3D Cube)**\nIf you'd like to make a 3D cube from cardboard:\n1. Cut out 6 identical squares from cardboard.\n2. Use tape, glue, or a hot glue gun to attach the edges of the squares together to form a cube.\n\n---\n\n### **4. Using 3D Software**\nIf you're working in 3D modeling software like Blender, Maya, or TinkerCAD:\n1. Open the software and create a new project.\n2. Insert a cube primitive (most 3D software has a built-in cube shape).\n3. Scale, move, or texture the cube as needed.\n\n---\n\n### **5. Using LEGO or Building Blocks**\nIf you have LEGO bricks or similar building blocks:\n1. Build the base with a square shape.\n2. Add layers of bricks, keeping the square shape, until it forms a cube.\n\n---\n\nLet me know if you'd like more detailed instructions for any specific approach!"
+        }
+      ],
+      "suggested_script": {
+        "code": "",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "make cube in blender",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "Creating a cube in Blender is a simple and straightforward process. Here\u2019s a step-by-step guide:\n\n### Method 1: Default Cube\nWhen you open a new Blender project, a cube is already present in the scene by default. If you accidentally delete it or want to create another one, follow the steps below.\n\n---\n\n### Method 2: Add a New Cube\n1. **Open Blender**: Start Blender and open your project.\n2. **Go to Object Mode**: Ensure you are in **Object Mode** (found in the top-left corner of the 3D Viewport).\n3. **Add a Cube**:\n   - Press **Shift + A** to open the Add menu.\n   - Hover over the **Mesh** option.\n   - Select **Cube** from the dropdown menu.\n4. **Position the Cube**:\n   - The cube will appear at the location of the 3D cursor (the crosshair-like red and white circle in the scene). If you want it to appear at a specific location, move the 3D cursor first.\n\n---\n\n### Method 3: Use Shortcuts\n- Press **Shift + A** > **Mesh** > **Cube** to quickly create a cube.\n\n---\n\n### Optional: Adjust the Cube\u2019s Size\n1. **Scale the Cube**:\n   - After adding the cube, press **S** to scale it and move your mouse to resize.\n   - To scale uniformly, drag the mouse outward or inward. To scale along a specific axis, press **X**, **Y**, or **Z** immediately after pressing **S**.\n2. **Adjust Dimensions**:\n   - In the right-side **Item** panel (press **N** to toggle it), you can manually input dimensions for precise measurements.\n\n---\n\n### Additional Notes:\n- You can edit the cube (e.g., extrude, bevel, subdivide) by switching to **Edit Mode** (press **Tab** to toggle between Object Mode and Edit Mode).\n- To reset your scene completely, go to **File > New > General**, and Blender will create a new project with a default cube in the center.\n\nThat's it! You've successfully created a cube in Blender."
+        }
+      ],
+      "suggested_script": {
+        "code": "",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "```python\nimport bpy\n\n# Create a cube\nbpy.ops.mesh.primitive_cube_add(size=2, location=(0, 0, 0))\n```"
+        }
+      ],
+      "suggested_script": {
+        "code": "import bpy\n\n# Create a cube\nbpy.ops.mesh.primitive_cube_add(size=2, location=(0, 0, 0))",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "Create a red sphere",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "```python\nimport bpy\n\n# Delete all existing objects\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\n\n# Create a new sphere\nbpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, 0))\nsphere = bpy.context.object\n\n# Create a new material\nmat = bpy.data.materials.new(name=\"RedMaterial\")\nmat.use_nodes = True\n\n# Set material to red\nnodes = mat.node_tree.nodes\nprincipled_node = nodes.get(\"Principled BSDF\")\nprincipled_node.inputs['Base Color'].default_value = (1, 0, 0, 1)  # RGBA for red\n\n# Assign material to the sphere\nsphere.data.materials.append(mat)\n```"
+        }
+      ],
+      "suggested_script": {
+        "code": "import bpy\n\n# Delete all existing objects\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\n\n# Create a new sphere\nbpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, 0))\nsphere = bpy.context.object\n\n# Create a new material\nmat = bpy.data.materials.new(name=\"RedMaterial\")\nmat.use_nodes = True\n\n# Set material to red\nnodes = mat.node_tree.nodes\nprincipled_node = nodes.get(\"Principled BSDF\")\nprincipled_node.inputs['Base Color'].default_value = (1, 0, 0, 1)  # RGBA for red\n\n# Assign material to the sphere\nsphere.data.materials.append(mat)",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "Create a red sphere",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "```python\nimport bpy\n\n# Delete all existing objects\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\n\n# Add a UV Sphere\nbpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, 0))\nsphere = bpy.context.object\n\n# Create a new material\nmaterial = bpy.data.materials.new(name=\"RedMaterial\")\nmaterial.use_nodes = True\nnodes = material.node_tree.nodes\n\n# Set the material to red\nprincipled_bsdf = nodes.get(\"Principled BSDF\")\nif principled_bsdf:\n    principled_bsdf.inputs['Base Color'].default_value = (1, 0, 0, 1)  # RGBA for red\n\n# Assign the material to the sphere\nsphere.data.materials.append(material)\n```"
+        }
+      ],
+      "suggested_script": {
+        "code": "import bpy\n\n# Delete all existing objects\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\n\n# Add a UV Sphere\nbpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, 0))\nsphere = bpy.context.object\n\n# Create a new material\nmaterial = bpy.data.materials.new(name=\"RedMaterial\")\nmaterial.use_nodes = True\nnodes = material.node_tree.nodes\n\n# Set the material to red\nprincipled_bsdf = nodes.get(\"Principled BSDF\")\nif principled_bsdf:\n    principled_bsdf.inputs['Base Color'].default_value = (1, 0, 0, 1)  # RGBA for red\n\n# Assign the material to the sphere\nsphere.data.materials.append(material)",
+        "language": "python"
+      }
+    }
+  },
+  {
+    "prompt": "create a red cube",
+    "response": {
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "```python\nimport bpy\n\n# Delete all existing objects\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\n\n# Create a new cube\nbpy.ops.mesh.primitive_cube_add(size=2, location=(0, 0, 0))\n\n# Get the created cube object\ncube = bpy.context.object\n\n# Create a new material\nmaterial = bpy.data.materials.new(name=\"RedMaterial\")\nmaterial.diffuse_color = (1, 0, 0, 1)  # Red color in RGBA\n\n# Assign the material to the cube\nif cube.data.materials:\n    cube.data.materials[0] = material\nelse:\n    cube.data.materials.append(material)\n```"
+        }
+      ],
+      "suggested_script": {
+        "code": "import bpy\n\n# Delete all existing objects\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\n\n# Create a new cube\nbpy.ops.mesh.primitive_cube_add(size=2, location=(0, 0, 0))\n\n# Get the created cube object\ncube = bpy.context.object\n\n# Create a new material\nmaterial = bpy.data.materials.new(name=\"RedMaterial\")\nmaterial.diffuse_color = (1, 0, 0, 1)  # Red color in RGBA\n\n# Assign the material to the cube\nif cube.data.materials:\n    cube.data.materials[0] = material\nelse:\n    cube.data.materials.append(material)",
+        "language": "python"
+      }
+    }
+  }
+]
